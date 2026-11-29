@@ -13,6 +13,7 @@ After simulating the voltage-divider biased BJT circuit in LTspice, record the D
 S. No.	VCC (V)	VB (V)	VE (V)	VC (V)	VBE (V)	VCE (V)	IB (µA)	IC (mA) 1 2 3 4 5 6 7 8 9 10
 
 Simulation Results :
+
 <img width="766" height="686" alt="WhatsApp Image 2026-11-29 at 3 33 52 PM" src="https://github.com/user-attachments/assets/442f93db-a08c-454b-bbd4-f9d7b66f19fa" />
 
 <img width="766" height="682" alt="WhatsApp Image 2026-11-29 at 3 33 52 PM (1)" src="https://github.com/user-attachments/assets/3eb7e6eb-9c9a-4bab-9b55-1d29e3186035" />
